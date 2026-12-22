@@ -1,4 +1,4 @@
-const PHOTOS=["images/photo-1.jpg", "images/photo-2.jpg", "images/photo-3.jpg", "images/photo-4.jpg", "images/photo-5.jpg"];
+const PHOTOS=["images/photo-1.jpg", "images/photo-21.jpg", "images/photo-3.jpg", "images/photo-4.jpg", "images/photo-5.jpg"];
 const $=s=>document.querySelector(s),r=Math.random,C=['#7c4db8','#c9aeea','#8d899c','#3b1c5a','#fff'];
 let d=0;$('h1').innerHTML=['Happy','birthday,','Kanish'].map(w=>'<span style="display:block" aria-hidden="true">'+[...w].map(c=>'<b style="animation-delay:'+(d++*.06)+'s">'+c+'</b>').join('')+'</span>').join('');
 for(let i=0;i<10;i++){const b=document.createElement('i');b.className='bal';b.style.cssText=`left:${i*10+r()*5}%;background:${C[i%3]};animation-duration:${9+r()*8}s;animation-delay:${r()*6}s`;$('header').append(b)}
